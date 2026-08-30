@@ -1,3 +1,5 @@
+
+
 # Lenovo-Y50-Hackintosh-OC
 Y50-70 UHD/4K(1080P) OpenCore5.8 10.15.4
 
@@ -5,7 +7,7 @@ BIOS settings
 
 To start, set BIOS to Windows 8 defaults.
 
-Then insure:
+Then ensure:
 - UEFI boot is enabled
 - secure boot is disabled
 - enable Legacy Boot (but UEFI first) and you may experience less boot time glitches
@@ -19,4 +21,3 @@ Also, be aware that hibernation (suspend to disk or S4 sleep) is not supported o
 - sudo pmset -a hibernatemode 0
 - sudo rm /var/vm/sleepimage
 - sudo mkdir /var/vm/sleepimage
-
